@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.4 — 2026-12-14
+
+- fix: 兼容 DSH 0.3。`engines.dsh` 与可选的 `@deepseek-ai/dsh` peer 范围都放宽为
+  `>=0.2.0-rc.2 <0.4.0-0`，DSH 0.3.0-rc.2 不再把整个 bundle 当作不兼容跳过。
+  0.3.0-rc.2 下已核对所用接口：注入的 client 包、`sessionProjections.register`
+  的投影定义形状、`user-questions/request` 事件与 `plugins.bundle.config` 插槽均未变化。
+
 ## 0.2.3 — 2026-11-20
 
 - fix: stop announcing delegated turns. A subagent or agent-team member finishing

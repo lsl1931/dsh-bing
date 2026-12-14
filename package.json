@@ -1,6 +1,6 @@
 {
   "name": "dsh-bing",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "DSH desktop notifications that name the project, with a soft phone-style bing and a warm, selectable sound pack.",
   "type": "module",
   "author": {
@@ -55,10 +55,11 @@
     "check": "npm run sounds:check && npm test && npm run build"
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=22",
+    "dsh": ">=0.2.0-rc.2 <0.4.0-0"
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh": ">=0.2.0-rc.2 <0.3.0-0"
+    "@deepseek-ai/dsh": ">=0.2.0-rc.2 <0.4.0-0"
   },
   "peerDependenciesMeta": {
     "@deepseek-ai/dsh": {

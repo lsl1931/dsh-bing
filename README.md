@@ -2,13 +2,13 @@
 
 [![CI](https://github.com/lsl1931/dsh-bing/actions/workflows/ci.yml/badge.svg)](https://github.com/lsl1931/dsh-bing/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![DSH](https://img.shields.io/badge/DSH-0.2.x-5b8cff)](https://github.com/deepseek-ai)
+[![DSH](https://img.shields.io/badge/DSH-0.2.x%20%7C%200.3.x-5b8cff)](https://github.com/deepseek-ai)
 
 > English: Windows toast notifications for DSH that name the project, with a warm, selectable phone-style sound pack.
 
 给 DSH 桌面端的**带项目名 Windows 通知**：会话结束、出错或停下来等你时 **bing** 你一下。内置一套柔和、接近手机系统提示音的合成音效，可在插件详情页里逐个试听和切换。
 
-当前版本 **0.2.1**，已在 DSH 桌面端 0.2.1-rc.2 / Windows 11 上实装。
+当前版本 **0.2.4**，已在 DSH 桌面端 0.2.1-rc.2 与 0.3.0-rc.2 / Windows 11 上实装。
 
 ## 为什么再做一个
 
@@ -52,7 +52,7 @@
 ## 环境
 
 - Windows 10 / 11
-- DSH 桌面端 0.2.x（profile `desktop`）
+- DSH 桌面端 0.2.x / 0.3.x（profile `desktop`）
 - 普通用户不需要 Node；仓库里的 `lib/` 已经构建好
 
 ## 安装
